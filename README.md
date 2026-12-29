@@ -2,6 +2,12 @@
 
 End-to-end machine learning system that detects fraudulent credit card transactions in real time. Built as a modular Python repository with a leak-free scikit-learn + XGBoost pipeline, Optuna hyperparameter tuning, MLflow experiment tracking, FastAPI serving, a Streamlit risk-scoring UI, Docker containerization, and GitHub Actions CI.
 
+## Live Demo
+- **UI (Streamlit):** https://credit-card-fraud-detection-ykuhpczxhiddrxaan8tjw2.streamlit.app/
+- **API (FastAPI / Swagger docs):** https://credit-card-fraud-detection-8wtf.onrender.com/docs
+
+*(Note: the Render free tier sleeps after inactivity, so the first prediction can take ~30–60 seconds while the container wakes up.)*
+
 ## Why This Isn't a Basic Accuracy Project
 Using the [Kaggle Credit Card Fraud Detection dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) (284,807 transactions, **0.172% fraud**), a naive model that predicts "legitimate" for every row achieves **99.83% accuracy** while catching zero frauds.
 
