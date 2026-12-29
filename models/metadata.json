@@ -1,0 +1,13 @@
+{
+  "threshold": 0.7986379861831665,
+  "test_pr_auc": 0.7963533108219325,
+  "test_roc_auc": 0.9811380455991703,
+  "best_params": {
+    "n_estimators": 357,
+    "max_depth": 5,
+    "learning_rate": 0.11841539507508592,
+    "subsample": 0.7026547840321711,
+    "colsample_bytree": 0.9378325165723214,
+    "min_child_weight": 7
+  }
+}
