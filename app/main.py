@@ -56,6 +56,11 @@ def load_artifacts():
     threshold = float(metadata["threshold"])
 
 
+@app.get("/")
+def root():
+    return {"message": "Fraud Detection API is running. Visit /docs to test."}
+
+
 @app.get("/health")
 def health():
     return {"status": "ok", "threshold": threshold}
