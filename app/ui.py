@@ -1,7 +1,7 @@
 import requests
 import streamlit as st
 
-API_URL = "http://localhost:8000/predict"
+API_URL = "https://credit-card-fraud-detection-8wtf.onrender.com/predict"
 
 st.set_page_config(page_title="Fraud Risk Scorer", page_icon="🛡️", layout="centered")
 st.title("🛡️ Real-Time Credit Card Fraud Scorer")
